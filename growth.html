@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mia Ma · Growth</title>
+<meta name="description" content="Mia Ma makes short video ads for microdrama apps on Meta, TikTok and AppLovin. In San Francisco from Dec 14, 2026 to Aug 10, 2027.">
+<meta property="og:title" content="Mia Ma · Growth">
+<meta property="og:description" content="A Claude skill I built drafts 200–300 ads every Monday. Three of the top four Meta ads by return on ad spend were mine.">
+<meta name="theme-color" content="#f1f0ec">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500&family=Geist+Mono:wght@400;500&display=swap">
+<style>
+/* The growth page: one sheet on the same table as the portfolio and résumé. Every claim comes from facts.md. */
+:root{
+  --paper:#f1f0ec; --print:#fbfbf9; --ink:#1c1b19; --soft:#6f6c64; --hair:#d9d7d0;
+  --serif:"Instrument Serif",Georgia,serif; --sans:"Geist",system-ui,-apple-system,sans-serif; --mono:"Geist Mono",ui-monospace,Menlo,monospace;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 var(--sans);-webkit-font-smoothing:antialiased;
+  padding-block:40px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+a{color:inherit;text-decoration:none;border-bottom:1px solid var(--hair)}
+a:hover{border-color:var(--ink)}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.mono{font:500 11px/1.4 var(--mono);letter-spacing:.09em;text-transform:uppercase;color:var(--soft)}
+.top{max-width:820px;margin:0 auto 18px;display:flex;justify-content:space-between;gap:12px}
+.top a{border:0}
+.sheet{max-width:820px;margin:0 auto;background:var(--print);padding:clamp(22px,5vw,56px);
+  box-shadow:0 1px 2px rgba(0,0,0,.06),0 18px 40px rgba(0,0,0,.09)}
+
+header h1{font:400 clamp(38px,7vw,60px)/1.04 var(--serif);margin:10px 0 16px;text-wrap:balance;letter-spacing:-.008em}
+header h1 em{font-style:italic}
+header .when{font-size:17px;margin:0 0 18px;max-width:52ch}
+.contact{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:15px}
+.contact a.main{border:1px solid var(--ink);border-radius:999px;padding:7px 15px;font:500 11px/1 var(--mono);letter-spacing:.09em;text-transform:uppercase;transition:background .2s,color .2s}
+.contact a.main:hover{background:var(--ink);color:var(--print)}
+.contact{align-items:center}
+
+section{border-top:1px solid var(--hair);margin-top:34px;padding-top:16px}
+section>h2{font:500 11px/1.4 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--soft);margin:0 0 16px}
+section p{margin:0 0 10px;max-width:62ch}
+.note{color:var(--soft);font-size:14px}
+
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin:0 0 18px}
+.stats div{min-width:0}
+.stats b{display:block;font:400 clamp(34px,4.6vw,44px)/1 var(--serif);font-variant-numeric:tabular-nums;margin-bottom:8px}
+.stats span{display:block;font-size:14.5px;text-wrap:balance}
+.stats small{display:block;color:var(--soft);font-size:13px;margin-top:3px}
+
+.ads{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.ad .frame{aspect-ratio:9/16;background:var(--ink);padding:0;box-shadow:0 1px 2px rgba(0,0,0,.08),0 8px 18px rgba(0,0,0,.1)}
+.ad video{display:block;width:100%;height:100%;object-fit:cover;background:var(--ink)}
+.ad h3{font:400 22px/1.15 var(--serif);margin:12px 0 2px}
+.ad p{margin:0;color:var(--soft);font-size:14px}
+
+.loop{list-style:none;margin:0 0 6px;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:s}
+.loop li{counter-increment:s;padding:14px 16px 14px 0;border-top:2px solid var(--ink);position:relative;font-size:14.5px;min-width:0}
+.loop li+li{padding-left:16px;border-left:1px solid var(--hair)}
+.loop li::before{content:counter(s,decimal-leading-zero);display:block;font:500 11px/1.4 var(--mono);letter-spacing:.09em;color:var(--soft);margin-bottom:6px}
+.loop li b{display:block;font:400 21px/1.15 var(--serif);margin-bottom:5px}
+.back{max-width:none;display:flex;align-items:center;gap:10px;color:var(--soft);font-size:14px;margin:0}
+.back i{flex:1;height:9px;border:1px solid var(--soft);border-top:0;display:block;max-width:100%}
+
+.learn{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.learn h3{font:400 22px/1.15 var(--serif);margin:0 0 6px;text-wrap:balance}
+.learn p{font-size:14.5px;margin:0}
+
+.also{display:grid;gap:14px}
+.also div{display:grid;grid-template-columns:190px 1fr;gap:4px 18px}
+.also h3{font:400 22px/1.15 var(--serif);margin:0}
+.also p{margin:0;font-size:14.5px}
+
+@media (max-width:700px){
+  .stats,.learn{grid-template-columns:1fr;gap:18px}
+  .loop{grid-template-columns:1fr}
+  .loop li,.loop li+li{padding:12px 0;border-left:0;border-top:1px solid var(--hair)}
+  .loop li:first-child{border-top:2px solid var(--ink)}
+  .back i{display:none}
+  .ads{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 14px}
+  .also div{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<nav class="top"><a class="mono" href="index.html">← Portfolio</a><span class="mono">Growth · Nov 2026</span></nav>
+<article class="sheet">
+  <header>
+    <span class="mono">Mia Ma</span>
+    <h1>I make short video ads, and <em>a Claude skill I built drafts <span style="white-space:nowrap">200–300</span> of them every Monday.</em></h1>
+    <p class="when">In San Francisco from December 14, 2026 to August 10, 2027, on a gap year from WashU.</p>
+    <div class="contact">
+      <a class="main" href="mailto:25miama@gmail.com">25miama@gmail.com</a>
+      <a href="resume.html">Résumé</a>
+      <a href="https://www.linkedin.com/in/miayma/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>Results on Meta · Oct 31 to Nov 29, 2026</h2>
+    <div class="stats">
+      <div><b>3 of the top 4</b><span>Meta ads by day-0 return on ad spend were mine.</span><small>Ranked #2, #3 and #4 of the team's 58 ads with $1,000+ of spend</small></div>
+      <div><b>45%</b><span>of the team's Meta spend ran on my ads.</span><small>$110K of spend, 1,720 first-time payers</small></div>
+      <div><b>9%</b><span>lower cost per payer than the other editors on the same dramas.</span><small>$63 against $69, across 20 shared dramas</small></div>
+    </div>
+    <p>I make the ads for COL Group's microdrama apps on Meta, TikTok and AppLovin. In those 30 days my ads ran on $122K of spend (90% on Meta), and I've just started doing the media buying myself.</p>
+  </section>
+
+  <section>
+    <h2>Three of the ads</h2>
+    <p class="note">Ranked among the team's 17 Meta ads with $2,500+ of spend, by day-0 return on ad spend. The team averaged $64 per payer.</p>
+    <div class="ads">
+      <div class="ad">
+        <div class="frame"><video src="img/ad-audience.mp4" poster="img/ad-audience.jpg" controls playsinline preload="none" aria-label="Ad for My Fated Mate's Alpha Uncle Marked Me"></video></div>
+        <h3>#2 of 17</h3>
+        <p>My Fated Mate's Alpha Uncle Marked Me. 53 payers at $58 each.</p>
+      </div>
+      <div class="ad">
+        <div class="frame"><video src="img/ad-fiancee.mp4" poster="img/ad-fiancee.jpg" controls playsinline preload="none" aria-label="Ad for The Billionaire Next Door's Vow"></video></div>
+        <h3>#5 of 17</h3>
+        <p>The Billionaire Next Door's Vow. 142 payers at $50 each.</p>
+      </div>
+      <div class="ad">
+        <div class="frame"><video src="img/ad-offrecord.mp4" poster="img/ad-offrecord.jpg" controls playsinline preload="none" aria-label="Ad for I Dumped the Cheating Quarterback for His Uncle"></video></div>
+        <h3>#7 of 17</h3>
+        <p>I Dumped the Cheating Quarterback for His Uncle. 89 payers at $50 each.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>The weekly loop</h2>
+    <ol class="loop">
+      <li><b>Draft</b>Every Monday I find which shows need ads and have my Claude skill make them, about 200–300 a week.</li>
+      <li><b>Fix and rank</b>I fix what needs fixing and rank how strong each one is to group them into creative sets.</li>
+      <li><b>Run</b>Either I or someone else puts them into ad sets.</li>
+      <li><b>Rewrite the rules</b>Each week I turn my fixes and the results into new rules for the skill.</li>
+    </ol>
+    <p class="back"><i></i>and the new rules draft next Monday's ads</p>
+  </section>
+
+  <section>
+    <h2>What the loop has taught me</h2>
+    <div class="learn">
+      <div><h3>Agents handle the part well and lose the whole.</h3><p>My most common fix is continuity. Each line works alone, but the story breaks between cuts.</p></div>
+      <div><h3>Plot beats music.</h3><p>A music-driven ad format I refined lost to plot-led ads in testing.</p></div>
+      <div><h3>One test a week, per platform.</h3><p>I run weekly tests on hook type, cut length, endings and packaging per platform.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Also</h2>
+    <div class="also">
+      <div><h3><a href="https://zixiangfont.com" target="_blank" rel="noopener">字相 Zixiang</a></h3><p>A Chinese font search engine I built alone, without an engineering background. I launched it on Zhihu myself, and it got about 2,000 visitors in the month after I posted about it.</p></div>
+      <div><h3><a href="https://potatates.github.io/col-website" target="_blank" rel="noopener">Company website</a></h3><p>I lead the design of COL Group's official company website rebuild, and built the prototype in Astro.</p></div>
+      <div><h3>Script guide</h3><p>I wrote the script team's guide to what English-speaking audiences love and won't tolerate, and I edit their scripts to sound native.</p></div>
+    </div>
+  </section>
+</article>
+</body>
+</html>
