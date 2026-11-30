@@ -20,7 +20,7 @@ window.SITE = {
 
 window.PROJECTS = [
   {
-    id: 'col', side: 'At work · 1', title: 'The company website', kind: 'Web · 2026',
+    id: 'col', side: 'COL Group', title: 'Company official website', kind: 'Web · 2026',
     idea: 'Weighing what the company wants to say against what visitors actually need.',
     beats: [
       ['The setup', 'No one on the team was technical, and everyone was asked to bring sitemaps. I suggested mockups instead and brought a full one, with every page and link fleshed out. The overseas CEO happened to be in that meeting and picked it.'],
@@ -34,7 +34,7 @@ window.PROJECTS = [
     ]
   },
   {
-    id: 'h5', side: 'At work · 2', title: 'Four sites in two weeks', kind: 'Mobile web · 2026',
+    id: 'h5', side: 'COL Group', title: 'Four sites in two weeks', kind: 'Mobile web · 2026',
     idea: 'Four reading and drama sites, shipped with no design team. What I chose to fix, and what I let go.',
     beats: [
       ['The setup', 'My department had no design team. When the front end’s first draft came back, I stepped in as PM and designer for all four sites: two for web novels, two for microdramas.'],
