@@ -4,36 +4,64 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Mia Ma</title>
-<meta name="description" content="Mia Ma designs and builds websites, apps and small games: a Chinese font finder, a belief game, an Enneagram guide, a friend clock and a cat café game.">
+<meta name="description" content="Mia Ma designs and builds websites, apps and small games, and makes short video ads at COL Group. In San Francisco from December 14, 2026.">
 <meta property="og:title" content="Mia Ma">
 <meta property="og:description" content="I design and build websites, apps and small games.">
-<meta property="og:image" content="img/zx-walk.jpg">
+<meta property="og:image" content="img/col-tour.jpg">
 <meta name="theme-color" content="#f1f0ec">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500&family=Geist+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 
-<!-- The table. Everything inside #world is laid out by main.js from projects.js. -->
-<div id="stage" aria-hidden="true"><div id="drift"><div id="world">
-  <div class="intro" id="intro"></div>
-  <div class="outro" id="outro"></div>
-  <article class="card" id="card"></article>
-</div></div></div>
+<div class="page">
+  <nav class="top">
+    <span class="mono">Mia Ma</span>
+    <span class="links">
+      <a href="growth.html">Ads and growth</a>
+      <a href="resume.html">Résumé</a>
+      <a href="https://www.linkedin.com/in/miayma/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:25miama@gmail.com">Email</a>
+    </span>
+  </nav>
 
-<div id="scroller" tabindex="0" aria-label="Scroll to move through the work"></div>
-<nav class="rail" id="rail" aria-label="Projects"></nav>
-<div class="top"><span class="mono" id="topline">Mia Ma · Portfolio</span></div>
-<div class="hint" id="hint" aria-hidden="true"><span class="mono">Scroll</span><i></i></div>
+  <header class="hello">
+    <h1>I design and build <em>websites, apps and small games.</em></h1>
+    <p>Right now I make ads and websites at COL Group. I'm in San Francisco from December 14, 2026 to August 10, 2027, on a gap year from WashU.</p>
+  </header>
 
-<!-- The same content as plain text, for screen readers and search engines. -->
-<main class="sr-only" id="text"></main>
-<noscript><div class="noscript"><h1>Mia Ma</h1><p>This portfolio is a table of work you move across by scrolling. It needs JavaScript to run.</p></div></noscript>
+  <!-- One row per project, written by main.js from projects.js. -->
+  <main id="work"></main>
 
-<script src="projects.js"></script>
-<script src="main.js"></script>
+  <section class="row ads" aria-labelledby="ads-title">
+    <div class="media three">
+      <a class="print tall" href="growth.html"><video src="img/ad-audience.mp4" poster="img/ad-audience.jpg" muted loop playsinline preload="none" aria-label="Video ad for a werewolf romance drama"></video></a>
+      <a class="print tall" href="growth.html"><video src="img/ad-fiancee.mp4" poster="img/ad-fiancee.jpg" muted loop playsinline preload="none" aria-label="Video ad for The Billionaire Next Door's Vow"></video></a>
+      <a class="print tall" href="growth.html"><video src="img/ad-offrecord.mp4" poster="img/ad-offrecord.jpg" muted loop playsinline preload="none" aria-label="Video ad for I Dumped the Cheating Quarterback for His Uncle"></video></a>
+    </div>
+    <div class="words">
+      <div class="mono">At work · COL Group · Video ads · 2026</div>
+      <h2 id="ads-title">Three of my ads</h2>
+      <p class="idea">A Claude skill I built drafts 200–300 ads every Monday. These three ranked #2, #5 and #7 of the team's 17 biggest Meta ads.</p>
+      <div class="beat"><h3>What I do</h3><p>I make short video ads for our microdrama apps on Meta, TikTok and AppLovin. I fix what needs fixing and rank how strong each one is to group them into creative sets.</p></div>
+      <div class="beat"><h3>Results, Oct 31 to Nov 29, 2026</h3><p>Three of the top four Meta ads by day-0 return on ad spend were mine, and 45% of the team's Meta spend ran on my ads.</p></div>
+      <a class="try" href="growth.html">Numbers and how it works →</a>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <a href="mailto:25miama@gmail.com">25miama@gmail.com</a>
+    <a href="growth.html">Ads and growth</a>
+    <a href="resume.html">Résumé</a>
+    <a href="https://www.linkedin.com/in/miayma/" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://github.com/potatates" target="_blank" rel="noopener">GitHub</a>
+  </footer>
+</div>
+
+<script src="projects.js?v=4"></script>
+<script src="main.js?v=5"></script>
 </body>
 </html>
